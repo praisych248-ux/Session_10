@@ -1,0 +1,21 @@
+fav_app = ("Instagram", "Zomato", "Spotify", "WhatsApp", "Flipkart")
+print("Fav app",fav_app)
+
+print("2nd app":fav_app[2])
+print("4th app":fav_app[4])
+
+
+
+ fav_apps[0] = "YouTube"
+
+# Error:
+# TypeError: 'tuple' object does not support item assignment
+# Reason: Tuples are immutable, which means their elements
+# cannot be changed after the tuple is created.
+
+print("middle three app:",fav_app[1:4])
+
+new_app=("chatgpt","amazone")
+ 
+all_app= fav_app+new_app
+print("all apps:",all_app)
